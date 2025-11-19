@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Donations - GreenSpark</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="services.html">Services</a>
+            <a href="contact.html">Contact</a>
+            <a href="donations.html">Donations</a>
+        </nav>
+    </header>
+    <main>
+        <h2>Support GreenSpark</h2>
+        <p>
+          Become a sponsor or donor! Fill in the form below to enquire about donations, volunteering, or sponsorship opportunities.
+        </p>
+        <form id="donationForm">
+            <label for="donorName">Name:</label>
+            <input type="text" id="donorName" name="donorName" required>
+            
+            <label for="donorEmail">Email:</label>
+            <input type="email" id="donorEmail" name="donorEmail" required>
+            
+            <label for="donationType">Type of Support:</label>
+            <select id="donationType" name="donationType" required>
+                <option value="">Choose...</option>
+                <option value="volunteer">Volunteer</option>
+                <option value="sponsor">Sponsor</option>
+                <option value="donation">Donation</option>
+            </select>
+            
+            <label for="amount">Amount/Details:</label>
+            <input type="text" id="amount" name="amount" required>
+            
+            <button type="submit">Submit Enquiry</button>
+        </form>
+        <div id="donationFormMsg"></div>
+    </main>
+    <footer>
+        <p>&copy; 2025 GreenSpark Electrical Solutions</p>
+    </footer>
+</body>
+</html>

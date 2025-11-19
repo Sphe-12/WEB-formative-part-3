@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact - GreenSpark</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="services.html">Services</a>
+            <a href="contact.html">Contact</a>
+            <a href="donations.html">Donations</a>
+        </nav>
+    </header>
+    <main>
+        <h2>Contact Us</h2>
+        <form id="contactForm" action="mailto:info@greenspark.com" method="post">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="type">Type of Message:</label>
+            <select id="type" name="type" required>
+                <option value="">Choose...</option>
+                <option value="general">General Inquiry</option>
+                <option value="feedback">Feedback</option>
+                <option value="service">Service Request</option>
+            </select>
+
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" required></textarea>
+
+            <button type="submit">Send</button>
+        </form>
+        <div id="contactFormMsg"></div>
+    </main>
+    <footer>
+        <p>&copy; 2025 GreenSpark Electrical Solutions</p>
+    </footer>
+</body>
+</html>
